@@ -25,3 +25,5 @@ tablet, and mobile devices.
 5. Open `index.html` in a web browser.
 6. For the best development experience, use the **Live Server** extension in Visual Studio Code.
 7. Open the provided local URL in your browser and view the responsive landing page.
+
+Key Features: Responsive design • Travel destination sections • Attractive hero section • Modern UI • Mobile-friendly layout • Interactive navigation.
